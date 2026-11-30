@@ -1,0 +1,56 @@
+/* Loaded only by the wide UQ presentation. */
+.uq {
+  --page-edge: clamp(10px, 1.4vw, 32px);
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+.uq #pHeader,
+.uq .deck-footer {
+  flex: none;
+  padding: 5px var(--page-edge);
+}
+.uq #deck,
+.uq.on-guided-slide #deck {
+  flex: 1 0 auto;
+  width: 100%;
+  min-height: 0;
+  max-width: none;
+  margin: 0;
+  padding: clamp(7px, 1.3vh, 16px) var(--page-edge) 8px;
+}
+
+@media (min-width: 901px) {
+  .uq #deck {
+    display: flex;
+    flex-direction: column;
+  }
+  .uq .slide-heading {
+    padding-bottom: clamp(6px, 1vh, 12px);
+    margin-bottom: clamp(8px, 1.6vh, 18px);
+  }
+  .uq:not(.on-guided-slide) #pScene {
+    margin-block: auto;
+    font-size: clamp(17px, min(1.5vw, 2.5vh), 30px);
+  }
+  .uq #deck .sci-figure .science-svg {
+    max-height: 46vh;
+  }
+  .uq #deck .uq-system .science-svg {
+    max-height: 43vh;
+  }
+  .uq #deck .uq-passage .science-svg {
+    max-height: 28vh;
+  }
+  .uq #deck .aft-study .sci-figure .science-svg {
+    max-height: 22vh;
+  }
+  .uq.on-guided-slide .g-viewport canvas,
+  .uq.on-guided-slide #gFallback {
+    height: clamp(230px, calc(80dvh - 280px), 850px);
+  }
+}
+@media (min-width: 901px) and (max-height: 820px) {
+  .uq #pScene[data-scene="11"] .kpi-row { margin-bottom: 12px; }
+  .uq #pScene[data-scene="11"] .cards3 > article { padding-block: 12px; }
+}
